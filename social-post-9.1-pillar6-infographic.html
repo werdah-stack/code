@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FPM Social Post 9.1 · Pillar 6 Infographic</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#111;display:flex;flex-direction:column;align-items:center;padding:20px;gap:14px;font-family:'Inter',sans-serif}
+.card{width:480px;background:#080808;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.07),0 12px 40px rgba(0,0,0,.5);position:relative;flex-shrink:0}
+.card::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,transparent 0,transparent 42px,rgba(255,255,255,.012) 42px,rgba(255,255,255,.012) 43px);z-index:1;pointer-events:none}
+.ocorner{position:absolute;top:0;right:0;width:0;height:0;border-style:solid;border-width:0 100px 100px 0;border-color:transparent rgba(255,168,79,.08) transparent transparent;z-index:1;pointer-events:none}
+.inner{position:relative;z-index:2;padding:28px 28px 24px}
+.pillar-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,168,79,.1);border:1px solid rgba(255,168,79,.2);padding:4px 10px;border-radius:2px;margin-bottom:10px}
+.pillar-badge span{font:700 8px 'Inter',sans-serif;color:#FFA84F;letter-spacing:1.8px;text-transform:uppercase}
+.tag{display:flex;align-items:center;gap:7px;font:700 9px 'Inter',sans-serif;letter-spacing:2.5px;text-transform:uppercase;color:#FFA84F;margin-bottom:8px}
+.tag::before{content:'';display:block;width:16px;height:2px;background:#FFA84F;border-radius:1px;flex-shrink:0}
+.title{font:900 32px/0.88 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#fff;letter-spacing:-0.5px}
+.title span{color:#FFA84F}
+.rule{width:30px;height:3px;background:#FFA84F;border-radius:2px;margin:12px 0}
+.subtitle{font:400 11px/1.55 'Inter',sans-serif;color:rgba(255,255,255,.4);margin-bottom:14px}
+.subtitle b{color:rgba(255,255,255,.75)}
+
+/* CHANNELS GRID */
+.channels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin-bottom:14px}
+.channel{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07);border-radius:3px;padding:9px 8px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:5px}
+.channel.active{background:rgba(255,168,79,.06);border-color:rgba(255,168,79,.2)}
+.ch-icon{font-size:16px}
+.ch-name{font:700 9px 'Inter',sans-serif;color:rgba(255,255,255,.7);letter-spacing:.3px}
+.ch-tag{font:600 7px 'Inter',sans-serif;color:rgba(255,168,79,.6);letter-spacing:1px;text-transform:uppercase}
+
+/* WHAT GOES WRONG */
+.wrong-list{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+.wrong-item{display:flex;align-items:flex-start;gap:8px;font:400 10.5px/1.4 'Inter',sans-serif;color:rgba(255,255,255,.5)}
+.wrong-item b{color:rgba(255,255,255,.8)}
+.x{color:rgba(255,80,80,.7);font-weight:800;font-size:11px;flex-shrink:0;margin-top:1px}
+.check{color:#FFA84F;font-weight:800;font-size:11px;flex-shrink:0;margin-top:1px}
+
+/* PAYOFF */
+.payoff{background:rgba(255,168,79,.08);border-left:3px solid #FFA84F;padding:10px 14px;margin-bottom:14px}
+.payoff-text{font:800 13px/1.2 'Barlow Condensed',sans-serif;text-transform:uppercase;color:rgba(255,255,255,.9);letter-spacing:.5px}
+.payoff-text span{color:#FFA84F}
+
+.bottom{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid rgba(255,255,255,.07)}
+.furl{font:600 8px 'Inter',sans-serif;color:rgba(255,255,255,.18);letter-spacing:1.8px;text-transform:uppercase}
+.badge{background:rgba(255,168,79,.1);border:1px solid rgba(255,168,79,.2);padding:4px 10px;border-radius:2px;font:700 8px 'Inter',sans-serif;color:#FFA84F;letter-spacing:1.5px;text-transform:uppercase}
+.dl-btn{background:#FFA84F;color:#000;border:none;padding:10px 24px;border-radius:3px;font:700 10px 'Inter',sans-serif;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:opacity .2s}
+.dl-btn:hover{opacity:.85}
+.dl-btn:disabled{opacity:.4;cursor:not-allowed}
+.dl-row{display:flex;gap:10px;align-items:center;justify-content:center}
+.status{font:400 10px 'Inter',sans-serif;color:rgba(255,168,79,.6);letter-spacing:.5px}
+.cap{font:400 10px 'Inter',sans-serif;color:rgba(140,140,140,.4);text-align:center;max-width:480px;line-height:1.5}
+</style>
+</head>
+<body>
+
+<div class="card" id="p0">
+  <div class="ocorner"></div>
+  <div class="inner">
+    <div class="pillar-badge"><span>Pillar 6 of 7</span></div>
+    <div class="tag">Multi-Channel Paid Demand</div>
+    <div class="title">RUNNING ADS<br>WITHOUT A<br>SYSTEM IS LIKE<br>POURING WATER<br>INTO A <span>LEAKING</span><br>BUCKET.</div>
+    <div class="rule"></div>
+    <div class="subtitle">Most flooring businesses run ads. <b>Very few run them right.</b></div>
+
+    <!-- CHANNELS -->
+    <div class="channels">
+      <div class="channel active">
+        <div class="ch-icon">🔍</div>
+        <div class="ch-name">Google</div>
+        <div class="ch-tag">Search</div>
+      </div>
+      <div class="channel active">
+        <div class="ch-icon">📘</div>
+        <div class="ch-name">Meta</div>
+        <div class="ch-tag">FB + IG</div>
+      </div>
+      <div class="channel active">
+        <div class="ch-icon">▶️</div>
+        <div class="ch-name">YouTube</div>
+        <div class="ch-tag">Video</div>
+      </div>
+      <div class="channel active">
+        <div class="ch-icon">📌</div>
+        <div class="ch-name">Pinterest</div>
+        <div class="ch-tag">Visual</div>
+      </div>
+      <div class="channel active">
+        <div class="ch-icon">🎵</div>
+        <div class="ch-name">TikTok</div>
+        <div class="ch-tag">Short</div>
+      </div>
+      <div class="channel">
+        <div class="ch-icon">⚡</div>
+        <div class="ch-name">Right Mix</div>
+        <div class="ch-tag">For You</div>
+      </div>
+    </div>
+
+    <!-- WRONG VS RIGHT -->
+    <div class="wrong-list">
+      <div class="wrong-item"><span class="x">✗</span><div>Running ads <b>without a follow-up system</b> — leads go cold</div></div>
+      <div class="wrong-item"><span class="x">✗</span><div>One channel only — <b>missing buyers</b> on other platforms</div></div>
+      <div class="wrong-item"><span class="check">✓</span><div><b>Right channel. Right buyer. Right message.</b> Every time.</div></div>
+      <div class="wrong-item"><span class="check">✓</span><div>Ads backed by <b>automation, SEO + content</b> — the full system</div></div>
+    </div>
+
+    <!-- PAYOFF -->
+    <div class="payoff">
+      <div class="payoff-text">PAID ADS <span>AMPLIFY</span> A GREAT SYSTEM.<br>THEY CAN'T <span>REPLACE</span> ONE.</div>
+    </div>
+
+    <div class="bottom">
+      <div class="furl">flooringprosmarketing.com</div>
+      <div class="badge">Pillar 6 of 7 →</div>
+    </div>
+  </div>
+</div>
+
+<div class="dl-row">
+  <button class="dl-btn" id="dlbtn" onclick="dlSlide()">Download PNG</button>
+  <span class="status" id="st"></span>
+</div>
+<div class="cap">Social Post 9.1 · Pillar 6 Infographic · FB / LI / IG</div>
+
+<script>
+async function dlSlide(){
+  const btn=document.getElementById('dlbtn');
+  const st=document.getElementById('st');
+  btn.disabled=true;st.textContent='Rendering...';
+  await document.fonts.ready;
+  await new Promise(r=>setTimeout(r,700));
+  try{
+    const el=document.getElementById('p0');
+    const canvas=await html2canvas(el,{scale:2,useCORS:true,backgroundColor:'#080808',logging:false});
+    const link=document.createElement('a');
+    link.download='FPM-Social-Post-9.1-Pillar6-Infographic.png';
+    link.href=canvas.toDataURL('image/png');
+    link.click();
+    st.textContent='Downloaded!';
+    setTimeout(()=>st.textContent='',3000);
+  }catch(e){st.textContent='Error — try again';}
+  btn.disabled=false;
+}
+</script>
+
+</body>
+</html>
